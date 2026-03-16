@@ -1,0 +1,15 @@
+{
+  "api_keys": {
+    "openai": "",
+    "anthropic": "",
+    "gemini": "",
+    "mistral": "",
+    "groq": "",
+    "together": ""
+  },
+  "provider": "gemini",
+  "model": "gemini-3-flash-preview",
+  "default_behavior": "coder",
+  "autosave": true,
+  "system_logs": false
+}

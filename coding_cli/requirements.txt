@@ -1,0 +1,6 @@
+openai
+anthropic
+google-genai
+prompt_toolkit
+rich
+pygments
